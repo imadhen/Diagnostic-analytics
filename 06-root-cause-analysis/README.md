@@ -1,13 +1,12 @@
 # Root cause analysis
 
-## Project brief · Payments
+[Project directory](../README.md)
 
-[Trace a spike in declined transactions](01-payments/README.md)
+- **Finance** · [Trace a spike in declined transfers](01-finance/README.md) · Brief
+- **Logistics** · [Trace a spike in missed dispatches](02-logistics/README.md) · Brief
 
-**Validation** — Match error codes to provider incident times.
+**Validation** — Match event codes to incident logs.
 
-[Additional project brief](../PRACTICE.md#case-06)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Contribution analysis](../07-contribution-analysis/README.md)
+[Next technique](../07-contribution-analysis/README.md)

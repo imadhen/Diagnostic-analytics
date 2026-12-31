@@ -1,13 +1,10 @@
 # Case studies
 
-## Project brief · Manufacturing
-
-[Investigate a decline in production yield](01-manufacturing/README.md)
-
-**Validation** — Match shifts on product mix and trace rework logs.
-
-[Additional project brief](../PRACTICE.md#case-17)
-
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
 [Project directory](../README.md)
+
+- **Finance** · [Investigate a fall in net interest income](01-finance/README.md) · Brief
+- **Logistics** · [Investigate a rise in late deliveries](02-logistics/README.md) · Brief
+
+**Validation** — Separate volume, mix and within-group effects.
+
+Private Mathematics repository · `statistics/README.md`

@@ -1,13 +1,12 @@
 # Variance decomposition
 
-## Project brief · Environment
+[Project directory](../README.md)
 
-[Separate within-station and between-station variation](01-environment/README.md)
+- **Finance** · [Separate within-branch and between-branch fee variation](01-finance/README.md) · Brief
+- **Logistics** · [Separate within-depot and between-depot delay variation](02-logistics/README.md) · Brief
 
-**Validation** — Weight stations by valid observation counts.
+**Validation** — Weight groups by observation counts.
 
-[Additional project brief](../PRACTICE.md#case-08)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Driver analysis](../09-driver-analysis/README.md)
+[Next technique](../09-driver-analysis/README.md)

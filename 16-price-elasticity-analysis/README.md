@@ -1,13 +1,12 @@
 # Price elasticity analysis
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Estimate how demand responds to price changes](01-retail/README.md)
+- **Finance** · [Estimate transfer demand response to fees](01-finance/README.md) · Brief
+- **Logistics** · [Estimate shipment demand response to freight rates](02-logistics/README.md) · Brief
 
-**Validation** — Check promotions and stockouts before interpreting elasticity.
+**Validation** — Check simultaneous promotions and capacity limits.
 
-[Additional project brief](../PRACTICE.md#case-16)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Case studies](../17-case-studies/README.md)
+[Next technique](../17-case-studies/README.md)

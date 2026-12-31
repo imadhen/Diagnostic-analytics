@@ -1,13 +1,12 @@
 # A/B testing
 
-## Project brief · Software
+[Project directory](../README.md)
 
-[Compare onboarding flows in a randomized test](01-software/README.md)
+- **Finance** · [Compare two invoice layouts on payment completion](01-finance/README.md) · Brief
+- **Logistics** · [Compare two dispatch screens on error rates](02-logistics/README.md) · Brief
 
-**Validation** — Check assignment ratios and use one outcome per user.
+**Validation** — Audit assignment ratios and use the randomized unit.
 
-[Additional project brief](../PRACTICE.md#case-12)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Quasi experimental methods](../13-quasi-experimental-methods/README.md)
+[Next technique](../13-quasi-experimental-methods/README.md)

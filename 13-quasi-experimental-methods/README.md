@@ -1,13 +1,12 @@
 # Quasi experimental methods
 
-## Project brief · Transport
+[Project directory](../README.md)
 
-[Assess a fare change using unaffected routes](01-transport/README.md)
+- **Finance** · [Evaluate a phased branch fee change](01-finance/README.md) · Brief
+- **Logistics** · [Evaluate a staggered depot upgrade](02-logistics/README.md) · Brief
 
-**Validation** — Inspect pre-trends and route substitution.
+**Validation** — Inspect pre-trends and spillovers to comparison sites.
 
-[Additional project brief](../PRACTICE.md#case-13)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Change point detection](../14-change-point-detection/README.md)
+[Next technique](../14-change-point-detection/README.md)

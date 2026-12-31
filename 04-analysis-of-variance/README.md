@@ -1,13 +1,12 @@
 # Analysis of variance
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Compare average basket values across store formats](01-retail/README.md)
+- **Finance** · [Compare collection costs across branches](01-finance/README.md) · Brief
+- **Logistics** · [Compare loading times across warehouses](02-logistics/README.md) · Brief
 
-**Validation** — Check variance differences and repeated shoppers.
+**Validation** — Check unequal variance and repeated measurements.
 
-[Additional project brief](../PRACTICE.md#case-04)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Contingency analysis](../05-contingency-analysis/README.md)
+[Next technique](../05-contingency-analysis/README.md)

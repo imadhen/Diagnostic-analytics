@@ -1,13 +1,12 @@
 # Anomaly investigation
 
-## Project brief · Geodesy
+[Project directory](../README.md)
 
-[Investigate a sudden displacement in station readings](01-geodesy/README.md)
+- **Finance** · [Investigate duplicate ledger postings](01-finance/README.md) · Brief
+- **Logistics** · [Investigate unexpected negative stock balances](02-logistics/README.md) · Brief
 
-**Validation** — Compare neighboring stations and equipment logs.
+**Validation** — Trace suspect entries to original event IDs.
 
-[Additional project brief](../PRACTICE.md#case-15)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Price elasticity analysis](../16-price-elasticity-analysis/README.md)
+[Next technique](../16-price-elasticity-analysis/README.md)

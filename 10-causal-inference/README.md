@@ -1,13 +1,12 @@
 # Causal inference
 
-## Project brief · E-commerce
+[Project directory](../README.md)
 
-[Assess whether coupons influence conversion](01-e-commerce/README.md)
+- **Finance** · [Assess reminders and overdue balances](01-finance/README.md) · Brief
+- **Logistics** · [Assess tracking alerts and failed deliveries](02-logistics/README.md) · Brief
 
-**Validation** — Map targeting rules and confounders before adjustment.
+**Validation** — Map assignment rules and potential confounders.
 
-[Additional project brief](../PRACTICE.md#case-10)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Experimental design](../11-experimental-design/README.md)
+[Next technique](../11-experimental-design/README.md)

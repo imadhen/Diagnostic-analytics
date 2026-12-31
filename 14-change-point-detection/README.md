@@ -1,13 +1,12 @@
 # Change point detection
 
-## Project brief · Energy
+[Project directory](../README.md)
 
-[Locate changes in baseline power usage](01-energy/README.md)
+- **Finance** · [Locate shifts in weekly cash withdrawals](01-finance/README.md) · Brief
+- **Logistics** · [Locate shifts in parcel processing times](02-logistics/README.md) · Brief
 
-**Validation** — Check meter replacements near detected shifts.
+**Validation** — Check reporting changes near estimated breakpoints.
 
-[Additional project brief](../PRACTICE.md#case-14)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Anomaly investigation](../15-anomaly-investigation/README.md)
+[Next technique](../15-anomaly-investigation/README.md)

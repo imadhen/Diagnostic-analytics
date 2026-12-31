@@ -1,13 +1,12 @@
 # Correlation analysis
 
-## Project brief · Energy
+[Project directory](../README.md)
 
-[Measure the association between temperature and load](01-energy/README.md)
+- **Finance** · [Measure the association between balances and fees](01-finance/README.md) · Brief
+- **Logistics** · [Measure the association between load and delay](02-logistics/README.md) · Brief
 
-**Validation** — Stratify by season and hour.
+**Validation** — Inspect outliers and compare within groups.
 
-[Additional project brief](../PRACTICE.md#case-02)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Regression analysis](../03-regression-analysis/README.md)
+[Next technique](../03-regression-analysis/README.md)

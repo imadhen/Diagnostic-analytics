@@ -1,13 +1,12 @@
 # Driver analysis
 
-## Project brief · Telecom
+[Project directory](../README.md)
 
-[Investigate drivers of support escalations](01-telecom/README.md)
+- **Finance** · [Identify drivers of late repayments](01-finance/README.md) · Brief
+- **Logistics** · [Identify drivers of failed deliveries](02-logistics/README.md) · Brief
 
-**Validation** — Exclude fields recorded after escalation.
+**Validation** — Exclude features recorded after the event.
 
-[Additional project brief](../PRACTICE.md#case-09)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Causal inference](../10-causal-inference/README.md)
+[Next technique](../10-causal-inference/README.md)

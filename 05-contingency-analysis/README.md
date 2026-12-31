@@ -1,13 +1,12 @@
 # Contingency analysis
 
-## Project brief · Education
+[Project directory](../README.md)
 
-[Compare completion status across learning formats](01-education/README.md)
+- **Finance** · [Compare delinquency status across loan terms](01-finance/README.md) · Brief
+- **Logistics** · [Compare damage status across packaging types](02-logistics/README.md) · Brief
 
 **Validation** — Inspect expected cell counts before testing.
 
-[Additional project brief](../PRACTICE.md#case-05)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Root cause analysis](../06-root-cause-analysis/README.md)
+[Next technique](../06-root-cause-analysis/README.md)

@@ -1,13 +1,12 @@
 # Regression analysis
 
-## Project brief · Manufacturing
+[Project directory](../README.md)
 
-[Estimate how machine speed relates to scrap rates](01-manufacturing/README.md)
+- **Finance** · [Estimate how invoice size relates to payment delay](01-finance/README.md) · Brief
+- **Logistics** · [Estimate how route distance relates to fuel costs](02-logistics/README.md) · Brief
 
-**Validation** — Inspect residuals by product and shift.
+**Validation** — Check residuals by account or vehicle type.
 
-[Additional project brief](../PRACTICE.md#case-03)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Analysis of variance](../04-analysis-of-variance/README.md)
+[Next technique](../04-analysis-of-variance/README.md)

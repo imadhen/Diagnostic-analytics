@@ -1,13 +1,12 @@
 # Hypothesis testing
 
-## Project brief · Logistics
+[Project directory](../README.md)
 
-[Test for changes in mean dispatch time](01-logistics/README.md)
+- **Finance** · [Test changes in average settlement delay](01-finance/README.md) · Brief
+- **Logistics** · [Test changes in mean dispatch time](02-logistics/README.md) · Brief
 
-**Validation** — Check repeated observations within depots.
+**Validation** — Account for repeated observations per account or depot.
 
-[Additional project brief](../PRACTICE.md#case-01)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Correlation analysis](../02-correlation-analysis/README.md)
+[Next technique](../02-correlation-analysis/README.md)

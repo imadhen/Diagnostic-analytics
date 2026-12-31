@@ -2,40 +2,42 @@
 
 **Why did it happen?** Quantify changes, investigate potential drivers and distinguish association from causal evidence.
 
+This portfolio covers **finance and logistics**. Each row links to two applications of the same technique.
+
 ## Worked projects
 
-- [Retail sales by category](07-contribution-analysis/01-sales-contributions/README.md) · Python 3 with synthetic data
-- [Booking decline by channel](07-contribution-analysis/02-booking-decline/README.md) · worked calculation with synthetic data
+- **Finance** · [Decompose a decline in fee income](07-contribution-analysis/01-finance/README.md)
+- **Logistics** · [Decompose a rise in freight costs](07-contribution-analysis/02-logistics/README.md)
 
 ## Project directory
 
-Each technique groups projects from different industries. The table highlights one application per technique. Briefs describe future work. Worked projects include results.
+Unmarked entries are project briefs. Projects marked **★** include runnable Python and synthetic data.
 
-| Technique | Industry | Application | Status |
-|---|---|---|---|
-| [01. Hypothesis testing](01-hypothesis-testing/README.md) | Logistics | Test for changes in mean dispatch time | Brief |
-| [02. Correlation analysis](02-correlation-analysis/README.md) | Energy | Measure the association between temperature and load | Brief |
-| [03. Regression analysis](03-regression-analysis/README.md) | Manufacturing | Estimate how machine speed relates to scrap rates | Brief |
-| [04. Analysis of variance](04-analysis-of-variance/README.md) | Retail | Compare average basket values across store formats | Brief |
-| [05. Contingency analysis](05-contingency-analysis/README.md) | Education | Compare completion status across learning formats | Brief |
-| [06. Root cause analysis](06-root-cause-analysis/README.md) | Payments | Trace a spike in declined transactions | Brief |
-| [07. Contribution analysis](07-contribution-analysis/README.md) | Retail | Attribute a sales change to product groups | Worked |
-| [08. Variance decomposition](08-variance-decomposition/README.md) | Environment | Separate within-station and between-station variation | Brief |
-| [09. Driver analysis](09-driver-analysis/README.md) | Telecom | Investigate drivers of support escalations | Brief |
-| [10. Causal inference](10-causal-inference/README.md) | E-commerce | Assess whether coupons influence conversion | Brief |
-| [11. Experimental design](11-experimental-design/README.md) | Agriculture | Design a randomized irrigation trial | Brief |
-| [12. A/B testing](12-ab-testing/README.md) | Software | Compare onboarding flows in a randomized test | Brief |
-| [13. Quasi experimental methods](13-quasi-experimental-methods/README.md) | Transport | Assess a fare change using unaffected routes | Brief |
-| [14. Change point detection](14-change-point-detection/README.md) | Energy | Locate changes in baseline power usage | Brief |
-| [15. Anomaly investigation](15-anomaly-investigation/README.md) | Geodesy | Investigate a sudden displacement in station readings | Brief |
-| [16. Price elasticity analysis](16-price-elasticity-analysis/README.md) | Retail | Estimate how demand responds to price changes | Brief |
-| [17. Case studies](17-case-studies/README.md) | Manufacturing | Investigate a decline in production yield | Brief |
+| Technique | Finance | Logistics |
+|---|---|---|
+| [1. Hypothesis testing](01-hypothesis-testing/README.md) | [Test changes in average settlement delay](01-hypothesis-testing/01-finance/README.md) | [Test changes in mean dispatch time](01-hypothesis-testing/02-logistics/README.md) |
+| [2. Correlation analysis](02-correlation-analysis/README.md) | [Measure the association between balances and fees](02-correlation-analysis/01-finance/README.md) | [Measure the association between load and delay](02-correlation-analysis/02-logistics/README.md) |
+| [3. Regression analysis](03-regression-analysis/README.md) | [Estimate how invoice size relates to payment delay](03-regression-analysis/01-finance/README.md) | [Estimate how route distance relates to fuel costs](03-regression-analysis/02-logistics/README.md) |
+| [4. Analysis of variance](04-analysis-of-variance/README.md) | [Compare collection costs across branches](04-analysis-of-variance/01-finance/README.md) | [Compare loading times across warehouses](04-analysis-of-variance/02-logistics/README.md) |
+| [5. Contingency analysis](05-contingency-analysis/README.md) | [Compare delinquency status across loan terms](05-contingency-analysis/01-finance/README.md) | [Compare damage status across packaging types](05-contingency-analysis/02-logistics/README.md) |
+| [6. Root cause analysis](06-root-cause-analysis/README.md) | [Trace a spike in declined transfers](06-root-cause-analysis/01-finance/README.md) | [Trace a spike in missed dispatches](06-root-cause-analysis/02-logistics/README.md) |
+| [7. Contribution analysis](07-contribution-analysis/README.md) | ★ [Decompose a decline in fee income](07-contribution-analysis/01-finance/README.md) | ★ [Decompose a rise in freight costs](07-contribution-analysis/02-logistics/README.md) |
+| [8. Variance decomposition](08-variance-decomposition/README.md) | [Separate within-branch and between-branch fee variation](08-variance-decomposition/01-finance/README.md) | [Separate within-depot and between-depot delay variation](08-variance-decomposition/02-logistics/README.md) |
+| [9. Driver analysis](09-driver-analysis/README.md) | [Identify drivers of late repayments](09-driver-analysis/01-finance/README.md) | [Identify drivers of failed deliveries](09-driver-analysis/02-logistics/README.md) |
+| [10. Causal inference](10-causal-inference/README.md) | [Assess reminders and overdue balances](10-causal-inference/01-finance/README.md) | [Assess tracking alerts and failed deliveries](10-causal-inference/02-logistics/README.md) |
+| [11. Experimental design](11-experimental-design/README.md) | [Design a randomized payment reminder trial](11-experimental-design/01-finance/README.md) | [Design a randomized picking workflow trial](11-experimental-design/02-logistics/README.md) |
+| [12. A/B testing](12-ab-testing/README.md) | [Compare two invoice layouts on payment completion](12-ab-testing/01-finance/README.md) | [Compare two dispatch screens on error rates](12-ab-testing/02-logistics/README.md) |
+| [13. Quasi experimental methods](13-quasi-experimental-methods/README.md) | [Evaluate a phased branch fee change](13-quasi-experimental-methods/01-finance/README.md) | [Evaluate a staggered depot upgrade](13-quasi-experimental-methods/02-logistics/README.md) |
+| [14. Change point detection](14-change-point-detection/README.md) | [Locate shifts in weekly cash withdrawals](14-change-point-detection/01-finance/README.md) | [Locate shifts in parcel processing times](14-change-point-detection/02-logistics/README.md) |
+| [15. Anomaly investigation](15-anomaly-investigation/README.md) | [Investigate duplicate ledger postings](15-anomaly-investigation/01-finance/README.md) | [Investigate unexpected negative stock balances](15-anomaly-investigation/02-logistics/README.md) |
+| [16. Price elasticity analysis](16-price-elasticity-analysis/README.md) | [Estimate transfer demand response to fees](16-price-elasticity-analysis/01-finance/README.md) | [Estimate shipment demand response to freight rates](16-price-elasticity-analysis/02-logistics/README.md) |
+| [17. Case studies](17-case-studies/README.md) | [Investigate a fall in net interest income](17-case-studies/01-finance/README.md) | [Investigate a rise in late deliveries](17-case-studies/02-logistics/README.md) |
 
-[Additional practice briefs](PRACTICE.md)
+[Paired practice guide](PRACTICE.md)
 
 ## Adding a project
 
-Create a numbered folder under the relevant technique and copy the [project template](PROJECT_TEMPLATE.md) into its README. Include the data source, reproducible steps and evidence behind the recommendation. Keep general models and proofs in Mathematics (private). Each project should be understandable independently.
+Choose finance or logistics and copy the [project template](PROJECT_TEMPLATE.md) into a numbered project folder under the relevant technique. Include the data source, reproducible steps and evidence behind the recommendation. General models and proofs belong in Mathematics.
 
 ## Related repositories
 

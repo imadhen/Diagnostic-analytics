@@ -1,10 +1,12 @@
 # Contribution analysis
 
-## Worked projects
+[Project directory](../README.md)
 
-- [Retail sales by category](01-sales-contributions/README.md) · Retail
-- [Booking decline by channel](02-booking-decline/README.md) · Hospitality
+- **Finance** · [Decompose a decline in fee income](01-finance/README.md) · Worked project
+- **Logistics** · [Decompose a rise in freight costs](02-logistics/README.md) · Worked project
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
+**Validation** — Reconcile signed contributions with the net movement.
 
-[Project directory](../README.md) · Next → [Variance decomposition](../08-variance-decomposition/README.md)
+Private Mathematics repository · `statistics/README.md`
+
+[Next technique](../08-variance-decomposition/README.md)

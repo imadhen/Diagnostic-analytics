@@ -1,13 +1,12 @@
 # Experimental design
 
-## Project brief · Agriculture
+[Project directory](../README.md)
 
-[Design a randomized irrigation trial](01-agriculture/README.md)
+- **Finance** · [Design a randomized payment reminder trial](01-finance/README.md) · Brief
+- **Logistics** · [Design a randomized picking workflow trial](02-logistics/README.md) · Brief
 
-**Validation** — Block plots by soil type and check spillovers.
+**Validation** — Block by baseline activity and check spillovers.
 
-[Additional project brief](../PRACTICE.md#case-11)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [A/B testing](../12-ab-testing/README.md)
+[Next technique](../12-ab-testing/README.md)

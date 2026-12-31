@@ -1,7 +1,13 @@
 # Causal inference
 
-Draw a causal graph for discounts and conversion.
+## Project brief · E-commerce
 
-**Validation.** Identify confounders before choosing adjustment variables.
+[Assess whether coupons influence conversion](01-e-commerce/README.md)
 
-[Roadmap](../README.md) · Next → [Experimental design](../11-experimental-design/README.md)
+**Validation** — Map targeting rules and confounders before adjustment.
+
+[Additional project brief](../PRACTICE.md#case-10)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Experimental design](../11-experimental-design/README.md)

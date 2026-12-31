@@ -1,7 +1,13 @@
 # Analysis of variance
 
-Compare mean spend across channels.
+## Project brief · Retail
 
-**Validation.** Inspect unequal variances and adjust pairwise comparisons.
+[Compare average basket values across store formats](01-retail/README.md)
 
-[Roadmap](../README.md) · Next → [Contingency analysis](../05-contingency-analysis/README.md)
+**Validation** — Check variance differences and repeated shoppers.
+
+[Additional project brief](../PRACTICE.md#case-04)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Contingency analysis](../05-contingency-analysis/README.md)

@@ -1,7 +1,13 @@
 # Hypothesis testing
 
-Test whether average stay length changed between periods.
+## Project brief · Logistics
 
-**Validation.** Report an effect size and interval, accounting for repeat guests.
+[Test for changes in mean dispatch time](01-logistics/README.md)
 
-[Roadmap](../README.md) · Next → [Correlation analysis](../02-correlation-analysis/README.md)
+**Validation** — Check repeated observations within depots.
+
+[Additional project brief](../PRACTICE.md#case-01)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Correlation analysis](../02-correlation-analysis/README.md)

@@ -1,7 +1,13 @@
 # Change point detection
 
-Locate shifts in weekly cancellations.
+## Project brief · Energy
 
-**Validation.** Check against holidays and reporting changes.
+[Locate changes in baseline power usage](01-energy/README.md)
 
-[Roadmap](../README.md) · Next → [Anomaly investigation](../15-anomaly-investigation/README.md)
+**Validation** — Check meter replacements near detected shifts.
+
+[Additional project brief](../PRACTICE.md#case-14)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Anomaly investigation](../15-anomaly-investigation/README.md)

@@ -1,7 +1,13 @@
 # Experimental design
 
-Design a trial of reminder emails.
+## Project brief · Agriculture
 
-**Validation.** Specify randomization unit and minimum detectable effect.
+[Design a randomized irrigation trial](01-agriculture/README.md)
 
-[Roadmap](../README.md) · Next → [A/B testing](../12-ab-testing/README.md)
+**Validation** — Block plots by soil type and check spillovers.
+
+[Additional project brief](../PRACTICE.md#case-11)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [A/B testing](../12-ab-testing/README.md)

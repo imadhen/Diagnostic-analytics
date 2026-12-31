@@ -1,7 +1,13 @@
 # Price elasticity analysis
 
-Estimate demand response to price changes.
+## Project brief · Retail
 
-**Validation.** Explain how demand-driven price setting could bias the estimate.
+[Estimate how demand responds to price changes](01-retail/README.md)
 
-[Roadmap](../README.md) · Next → [Case studies](../17-case-studies/README.md)
+**Validation** — Check promotions and stockouts before interpreting elasticity.
+
+[Additional project brief](../PRACTICE.md#case-16)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Case studies](../17-case-studies/README.md)

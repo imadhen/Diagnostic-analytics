@@ -1,7 +1,13 @@
 # Driver analysis
 
-Rank candidate predictors of refund requests.
+## Project brief · Telecom
 
-**Validation.** Check ranking stability across resamples.
+[Investigate drivers of support escalations](01-telecom/README.md)
 
-[Roadmap](../README.md) · Next → [Causal inference](../10-causal-inference/README.md)
+**Validation** — Exclude fields recorded after escalation.
+
+[Additional project brief](../PRACTICE.md#case-09)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Causal inference](../10-causal-inference/README.md)

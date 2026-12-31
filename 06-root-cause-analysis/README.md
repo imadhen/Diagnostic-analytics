@@ -1,7 +1,13 @@
 # Root cause analysis
 
-Investigate a sudden increase in failed payments.
+## Project brief · Payments
 
-**Validation.** Cross-check gateway logs against tracking changes.
+[Trace a spike in declined transactions](01-payments/README.md)
 
-[Roadmap](../README.md) · Next → [Contribution analysis](../07-contribution-analysis/README.md)
+**Validation** — Match error codes to provider incident times.
+
+[Additional project brief](../PRACTICE.md#case-06)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Contribution analysis](../07-contribution-analysis/README.md)
